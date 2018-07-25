@@ -32,4 +32,15 @@ params:
         editable=False,  
         description="It's calculated, I can't to edit")
 
-    
+## Using in views.py or anywhere
+
+```
+from django_admin_conf_vars.global_vars import config
+
+def my_view(request):
+    MY_TIME_VAR = config.MY_TIME_VAR
+    print("MY_TIME_VAR is {}".format(MY_TIME_VAR))
+
+    return ....
+
+```
